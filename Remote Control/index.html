@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <section class="d-flex justify-content-center align-items-center">
+        <div class="remote d-flex align-items-center flex-column rounded-5 mt-5 ">
+            <div class="screen mb-4 px-3 py-0">
+                <div class="up row disappear">
+                    <div class="left col-3">
+                        <div class="modes pt-1 d-flex flex-column justify-content-center align-items-center gap-3">
+                            <div class="cold">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 48 48">
+                                    <path fill="none" stroke="currentColor" stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        d="M24 24V2.5m-3.099 1.196L24 6.795m-5.46.606L24 11.759m3.099-8.063L24 6.795m5.46.606L24 11.759M24 24L8.797 8.797m-1.345 3.037h4.382m-3.432 4.289l6.942-.779m-3.51-7.892v4.382m4.289-3.432l-.779 6.942M24 24H2.5m1.196 3.099L6.795 24m.606 5.46L11.759 24m-8.063-3.099L6.795 24m.606-5.46L11.759 24M24 24L8.797 39.203m3.037 1.345v-4.382m4.289 3.432l-.779-6.942m-7.892 3.51h4.382m-3.432-4.289l6.942.779M24 24v21.5m3.099-1.196L24 41.205m5.46-.606L24 36.241m-3.099 8.063L24 41.205m-5.46-.606L24 36.241M24 24l15.203 15.203m1.345-3.037h-4.382m3.432-4.289l-6.942.779m3.51 7.892v-4.382m-4.289 3.432l.779-6.942M24 24h21.5m-1.196-3.099L41.205 24m-.606-5.46L36.241 24m8.063 3.099L41.205 24m-.606 5.46L36.241 24M24 24L39.203 8.797m-3.037-1.345v4.382m-4.289-3.432l.779 6.942m7.892-3.51h-4.382m3.432 4.289l-6.942-.779"
+                                        stroke-width="1" />
+                                </svg>
+                            </div>
+                            <div class="dry">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M17.375 15.5q-.45-.2-.913-.35T15.5 15q-.4 0-.775.088t-.725.237q-.275.125-.575.025T13 14.975q-.125-.3 0-.6t.425-.425q.5-.2 1.025-.325t1.05-.125q.575 0 1.138.138t1.087.337q.45.2.913.35t.962.15q.4 0 .775-.087t.725-.238q.275-.125.575-.025t.425.375q.125.3 0 .6t-.425.425q-.5.2-1.025.325t-1.05.125q-.575 0-1.137-.137t-1.088-.338m0 3q-.45-.2-.913-.35T15.5 18q-.4 0-.775.088t-.725.237q-.275.125-.575.025T13 17.975q-.125-.3 0-.6t.425-.425q.5-.2 1.025-.325t1.05-.125q.575 0 1.138.137t1.087.338q.45.2.913.35t.962.15q.4 0 .775-.088t.725-.237q.275-.125.575-.025t.425.375q.125.3 0 .6t-.425.425q-.5.2-1.025.325t-1.05.125q-.575 0-1.137-.137t-1.088-.338m0 3q-.45-.2-.913-.35T15.5 21q-.4 0-.775.088t-.725.237q-.275.125-.575.025T13 20.975q-.125-.3 0-.6t.425-.425q.5-.2 1.025-.325t1.05-.125q.575 0 1.138.137t1.087.338q.45.2.913.35t.962.15q.4 0 .775-.088t.725-.237q.275-.125.575-.025t.425.375q.125.3 0 .6t-.425.425q-.5.2-1.025.325t-1.05.125q-.575 0-1.137-.137t-1.088-.338M6.35 7.05l4.6-4.525q.225-.2.5-.312T12 2.1t.55.113t.5.312l4.6 4.525q.625.6 1.1 1.313t.775 1.512q.225.575-.187 1.088t-1.063.512H13q-.825 0-1.412.588T11 13.475V18.8q0 .65-.513 1.063t-1.112.212q-2.4-.8-3.887-2.85T4 12.6q0-1.65.613-3.062T6.35 7.05" />
+                                </svg>
+                            </div>
+                            <div class="heat">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+                                    <path fill="currentColor"
+                                        d="M5 14q0-2.248 1.252-4.434t3.427-3.868q.415-.336.887-.105t.472.734v.396q0 .985.905 1.78q.905.797 2.082.797q.464 0 .909-.159q.445-.158.841-.45q.2-.154.436-.16q.235-.004.433.158q1.114.99 1.735 2.384T19 14q0 2.296-1.306 4.07t-3.344 2.478q.54-.465.845-1.11t.305-1.388q0-.673-.26-1.301t-.748-1.116L12 13.196l-2.467 2.437q-.494.494-.764 1.11q-.269.615-.269 1.307q0 .742.305 1.388t.845 1.11q-2.039-.704-3.344-2.478T5 14m7 .592l1.779 1.748q.348.348.535.777q.186.43.186.933q0 1.014-.73 1.732T12 20.5t-1.77-.718t-.73-1.732q0-.479.177-.91t.544-.8z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right col-9">
+                        <div class="fan row">
+                            <div class="fans text-uppercase col-6 active">fan</div>
+                            <div class="auto text-uppercase col-6 ">auto</div>
+                        </div>
+                        <div class="tempNumber row  mt-4">
+                            <h1 id="temp" class="col-6">16</h1>
+                            <div class="col-6 mt-2">C
+                                <span>○</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="down row disappear">
+                    <div class="empty col-3"></div>
+                    <div class="timer col-9">
+                        <div class="row align-items-center">
+                            <svg class="col-4" xmlns="http://www.w3.org/2000/svg" width="35px" height="35px"
+                                viewBox="0 0 56 56">
+                                <path fill="currentColor"
+                                    d="M28 51.906c13.055 0 23.906-10.828 23.906-23.906c0-13.055-10.828-23.906-23.883-23.906c-1.242 0-1.851.75-1.851 1.968v9.094c0 1.008.68 1.828 1.71 1.828c1.032 0 1.735-.82 1.735-1.828V8.148C39.93 8.968 47.898 17.5 47.898 28A19.84 19.84 0 0 1 28 47.922c-11.063 0-19.945-8.86-19.922-19.922c.023-4.922 1.781-9.398 4.711-12.844c.726-.914.773-2.015 0-2.836c-.774-.843-2.086-.773-2.93.282C6.273 16.773 4.094 22.164 4.094 28c0 13.078 10.828 23.906 23.906 23.906m3.75-20.297c1.851-1.922 1.477-4.547-.75-6.093l-12.4-8.649c-1.171-.82-2.39.399-1.57 1.57l8.649 12.399c1.547 2.227 4.171 2.625 6.07.773" />
+                            </svg>
+                            <div class="col-8 fs-3">11 05</div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="buttons d-flex flex-column">
+                <div class="one d-flex justify-content-center gap-3 align-items-center mb-4">
+                    <button class="rounded-circle fs-5">OK</button>
+                    <button onclick="toggle()" class="rounded-circle p-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="-3 -2.5 24 24">
+                            <path fill="currentColor"
+                                d="M12 4.1a.97.97 0 0 1-.617-.898c0-.536.448-.972 1-.972q.175.001.332.055q.001-.005.004-.003C15.834 3.658 18 6.708 18 10.252C18 15.082 13.97 19 9 19s-9-3.917-9-8.749C0 6.732 2.137 3.7 5.218 2.31a1 1 0 0 1 .392-.076c.552 0 1 .435 1 .971a.97.97 0 0 1-.61.896c-2.365 1.092-4 3.436-4 6.15c0 3.758 3.134 6.805 7 6.805s7-3.047 7-6.805c0-2.714-1.635-5.058-4-6.15zM9 0a1 1 0 0 1 1 1v6a1 1 0 1 1-2 0V1a1 1 0 0 1 1-1" />
+                        </svg>
+                    </button>
+                    <button class="rounded-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30px" height="30px" viewBox="0 0 512 512">
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="32"
+                                d="M112.91 128A191.85 191.85 0 0 0 64 254c-1.18 106.35 85.65 193.8 192 194c106.2.2 192-85.83 192-192c0-104.54-83.55-189.61-187.5-192a4.36 4.36 0 0 0-4.5 4.37V152" />
+                            <path fill="currentColor"
+                                d="m233.38 278.63l-79-113a8.13 8.13 0 0 1 11.32-11.32l113 79a32.5 32.5 0 0 1-37.25 53.26a33.2 33.2 0 0 1-8.07-7.94" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="two d-flex justify-content-center gap-4  align-items-center mb-4">
+                    <button onclick="tempDecrease() ">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+                            <path fill="none" stroke="currentColor" stroke-linecap="square" stroke-width="2"
+                                d="M16.502 12h-9" />
+                        </svg>
+                    </button>
+                    <button onclick="tempIncrease()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 24 24">
+                            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="1.5" d="M6 12h6m6 0h-6m0 0V6m0 6v6" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="three row d-flex justify-content-center gap-4 mb-4">
+                    <button class="col-6 text-uppercase" onclick="fanMove()">fan</button>
+                    <button class="col-6 text-uppercase">mode</button>
+                    <button class="col-6 text-uppercase">clock</button>
+                    <button class="col-6 text-uppercase">timer</button>
+                </div>
+                <div class=" four row g-4">
+                    <div class="col-4">
+                        <button class=" text-uppercase">blow</button>
+                    </div>
+                    <div class="col-4">
+                        <button onclick="auto()" class=" text-uppercase">auto</button>
+                    </div>
+                    <div class="col-4">
+                        <button class=" text-uppercase">light</button>
+                    </div>
+                    <div class="col-4">
+                        <button class=" text-uppercase">temp</button>
+                    </div>
+                    <div class="col-4">
+                        <button class=" text-uppercase">turbo</button>
+                    </div>
+                    <div class="col-4">
+                        <button class=" text-uppercase">sleep</button>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="./index.js"></script>
+</body>
+
+</html>
